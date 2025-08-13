@@ -1,0 +1,8 @@
+openshift-deployment:
+  image:
+    repository: ghcr.io/rhdh-demo-gh/nextjs-sample
+    pullPolicy: IfNotPresent
+    tag: "main"
+  
+  service:
+    port: 3000
